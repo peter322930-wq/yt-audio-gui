@@ -1,0 +1,3 @@
+bin/
+selftest_result.txt
+*.part
